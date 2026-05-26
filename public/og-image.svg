@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#030712"/>
+      <stop offset="100%" style="stop-color:#0a1628"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e2e8f0"/>
+      <stop offset="50%" style="stop-color:#22d3ee"/>
+      <stop offset="100%" style="stop-color:#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="600" cy="280" r="120" fill="none" stroke="#22d3ee" stroke-width="1" opacity="0.3"/>
+  <circle cx="600" cy="280" r="80" fill="none" stroke="#a78bfa" stroke-width="1" opacity="0.2"/>
+  <circle cx="600" cy="280" r="20" fill="#22d3ee" opacity="0.8"/>
+  <text x="600" y="380" text-anchor="middle" fill="url(#text)" font-family="system-ui,sans-serif" font-size="72" font-weight="800">Rahul Kumar</text>
+  <text x="600" y="440" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="24">Senior Full-Stack Engineer · Digital Universe</text>
+</svg>
